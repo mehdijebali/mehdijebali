@@ -68,7 +68,7 @@ motto: "If you do it twice, automate it."
 
 **🐧 OS, Scripting & Languages**
 <br/>
-<img src="https://skillicons.dev/icons?i=linux,bash,python,angular,springboot,yaml&theme=dark" alt="OS & languages"/>
+<img src="https://skillicons.dev/icons?i=linux,bash,python,angular,spring,yaml&theme=dark" alt="OS & languages"/>
 
 **🗄️ Databases & Web**
 <br/>
@@ -100,7 +100,7 @@ motto: "If you do it twice, automate it."
 </div>
 
 ---
-
+<!--
 ## 🚀 Featured Projects
 
 | Project | Description | Stack |
@@ -111,7 +111,7 @@ motto: "If you do it twice, automate it."
 | 📊 [**monitoring-stack**](https://github.com/YOUR_GITHUB_USERNAME/) | Full observability stack with dashboards and alerting | Prometheus · Grafana · Alertmanager |
 
 > 💡 Replace these with your own repositories, or pin them on your profile.
-
+--->
 ---
 
 ## 🧭 My DevOps Workflow
@@ -135,7 +135,6 @@ flowchart LR
 ![AWS](https://img.shields.io/badge/AWS_Certified-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
 ![CKA](https://img.shields.io/badge/CKA-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform_Associate-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure_Administrator-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 
 ---
 

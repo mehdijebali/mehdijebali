@@ -31,7 +31,7 @@ focus:
   - Infrastructure as Code (Terraform, Ansible)
   - Cloud architecture (AWS / Azure / GCP)
   - Observability, monitoring & reliability
-currently_learning: [Platform Engineering, GitOps with ArgoCD, FinOps]
+currently_learning: [Platform Engineering, DevSecOps, GitOps with ArgoCD, FinOps]
 motto: "If you do it twice, automate it."
 ```
 
@@ -52,7 +52,7 @@ motto: "If you do it twice, automate it."
 
 **📦 Containers & Orchestration**
 <br/>
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,podman&theme=dark" alt="Containers"/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes&theme=dark" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/podman/podman-original.svg" alt="Containers"/>
 
 **🏗️ Infrastructure as Code & Config**
 <br/>
@@ -64,7 +64,7 @@ motto: "If you do it twice, automate it."
 
 **📊 Monitoring & Observability**
 <br/>
-<img src="https://skillicons.dev/icons?i=prometheus,grafana,opentelemetry&theme=dark" alt="Monitoring"/>
+<img src="https://skillicons.dev/icons?i=prometheus,grafana&theme=dark" src="" alt="Monitoring"/>
 
 **🐧 OS, Scripting & Languages**
 <br/>

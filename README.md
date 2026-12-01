@@ -89,8 +89,8 @@ motto: "If you do it twice, automate it."
 
 <div align="center">
 
-<img height="170" src="https://mehdijebali/github-readme-stats.vercel.app/api?username=mehdijebali&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" alt="GitHub stats"/>
-<img height="170" src="https://mehdijebali/github-readme-stats.vercel.app/api/top-langs/?username=mehdijebali&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
+<img height="170" src="https://mehdi.vercel.app/api?username=mehdijebali&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" alt="GitHub stats"/>
+<img height="170" src="https://mehdi.vercel.app/api/top-langs/?username=mehdijebali&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
 
 <br/>
 

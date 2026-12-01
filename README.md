@@ -98,7 +98,11 @@ motto: "If you do it twice, automate it."
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/mehdijebali/mehdijebali/main/metrics.plugin.isocalendar.svg" width="100%" alt="Contribution calendar"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mehdijebali/mehdijebali/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mehdijebali/mehdijebali/output/github-snake.svg"/>
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/mehdijebali/mehdijebali/output/github-snake.svg" width="100%"/>
+</picture>
 
 <br/>
 

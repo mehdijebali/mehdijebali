@@ -69,8 +69,7 @@ motto: "If you do it twice, automate it."
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opentelemetry/opentelemetry-original.svg" height="48" alt="OpenTelemetry"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dynatrace/dynatrace-original.svg" height="48" alt="Dynatrace"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/elasticsearch/elasticsearch-original.svg" height="48" alt="Elasticsearch"/>
-<br/>
-<img src="https://img.shields.io/badge/AppDynamics-049FD9?style=for-the-badge&logo=cisco&logoColor=white" alt="AppDynamics"/>
+<img src="https://api.iconify.design/logos/appdynamics-icon.svg" height="48" alt="AppDynamics"/>
 
 **🐧 OS, Scripting & Languages**
 <br/>
@@ -79,6 +78,8 @@ motto: "If you do it twice, automate it."
 **🗄️ Databases & Web**
 <br/>
 <img src="https://skillicons.dev/icons?i=nginx,postgres,mysql,redis&theme=dark" alt="Databases"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apache/apache-original.svg" height="48" alt="Apache httpd"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/haproxy/haproxy-original.svg" height="48" alt="HAProxy"/>
 
 </div>
 
@@ -88,20 +89,20 @@ motto: "If you do it twice, automate it."
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=mehdijebali&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehdijebali&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+<img src="https://streak-stats.demolab.com?user=mehdijebali&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mehdijebali&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph"/>
 
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="Trophies"/>
+<img src="https://github-profile-trophy.vercel.app/?username=mehdijebali&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="Trophies"/>
 
 </div>
 

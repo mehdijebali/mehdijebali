@@ -98,11 +98,11 @@ motto: "If you do it twice, automate it."
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mehdijebali&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph"/>
+<img src="https://YOUR-GRAPH-APP.vercel.app/graph?username=mehdijebali&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph"/>
 
 <br/>
 
-<img src="https://github-profile-trophy-sand-sigma.vercel.app/?username=mehdijebali&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="Trophies"/>
+<img src="https://YOUR-TROPHY-APP.vercel.app/?username=mehdijebali&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="Trophies"/>
 
 </div>
 

@@ -10,9 +10,9 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/mehdi-jebali/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:mehdi.benhedi.jebali@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://github.com/YOUR_GITHUB_USERNAME"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://github.com/mehdijebali"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=2c5364&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
@@ -48,11 +48,11 @@ motto: "If you do it twice, automate it."
 
 **☁️ Cloud**
 <br/>
-<img src="https://skillicons.dev/icons?i=aws,azure,gcp&theme=dark" alt="Cloud"/>
+<img src="https://skillicons.dev/icons?i=aws,gcp&theme=dark" alt="Cloud"/>
 
 **📦 Containers & Orchestration**
 <br/>
-<img src="https://skillicons.dev/icons?i=docker,kubernetes&theme=dark" alt="Containers"/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,podman&theme=dark" alt="Containers"/>
 
 **🏗️ Infrastructure as Code & Config**
 <br/>
@@ -64,15 +64,15 @@ motto: "If you do it twice, automate it."
 
 **📊 Monitoring & Observability**
 <br/>
-<img src="https://skillicons.dev/icons?i=prometheus,grafana&theme=dark" alt="Monitoring"/>
+<img src="https://skillicons.dev/icons?i=prometheus,grafana,opentelemetry&theme=dark" alt="Monitoring"/>
 
 **🐧 OS, Scripting & Languages**
 <br/>
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,python,go,yaml&theme=dark" alt="OS & languages"/>
+<img src="https://skillicons.dev/icons?i=linux,bash,python,angular,springboot,yaml&theme=dark" alt="OS & languages"/>
 
 **🗄️ Databases & Web**
 <br/>
-<img src="https://skillicons.dev/icons?i=nginx,postgres,mysql,redis,mongodb&theme=dark" alt="Databases"/>
+<img src="https://skillicons.dev/icons?i=nginx,postgres,mysql,redis&theme=dark" alt="Databases"/>
 
 </div>
 

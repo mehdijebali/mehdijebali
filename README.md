@@ -52,7 +52,8 @@ motto: "If you do it twice, automate it."
 
 **📦 Containers & Orchestration**
 <br/>
-<img src="https://skillicons.dev/icons?i=docker,kubernetes&theme=dark" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/podman/podman-original.svg" alt="Containers"/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes&theme=dark" alt="Containers"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/podman/podman-original.svg" height="48" alt="Podman"/>
 
 **🏗️ Infrastructure as Code & Config**
 <br/>
@@ -65,6 +66,11 @@ motto: "If you do it twice, automate it."
 **📊 Monitoring & Observability**
 <br/>
 <img src="https://skillicons.dev/icons?i=prometheus,grafana&theme=dark" src="" alt="Monitoring"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opentelemetry/opentelemetry-original.svg" height="48" alt="OpenTelemetry"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dynatrace/dynatrace-original.svg" height="48" alt="Dynatrace"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/elasticsearch/elasticsearch-original.svg" height="48" alt="Elasticsearch"/>
+<br/>
+<img src="https://img.shields.io/badge/AppDynamics-049FD9?style=for-the-badge&logo=cisco&logoColor=white" alt="AppDynamics"/>
 
 **🐧 OS, Scripting & Languages**
 <br/>

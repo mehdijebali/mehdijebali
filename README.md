@@ -77,7 +77,7 @@ motto: "If you do it twice, automate it."
 
 **🗄️ Databases & Web**
 <br/>
-<img src="https://skillicons.dev/icons?i=nginx,postgres,mysql,redis&theme=dark" alt="Databases"/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,nginx&theme=dark" alt="Databases"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apache/apache-original.svg" height="48" alt="Apache httpd"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/haproxy/haproxy-original.svg" height="48" alt="HAProxy"/>
 
@@ -89,8 +89,8 @@ motto: "If you do it twice, automate it."
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=mehdijebali&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehdijebali&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
+<img height="170" src="https://mehdijebali/github-readme-stats.vercel.app/api?username=mehdijebali&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" alt="GitHub stats"/>
+<img height="170" src="https://mehdijebali/github-readme-stats.vercel.app/api/top-langs/?username=mehdijebali&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
 
 <br/>
 

@@ -104,10 +104,6 @@ motto: "If you do it twice, automate it."
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/mehdijebali/mehdijebali/output/github-snake.svg" width="100%"/>
 </picture>
 
-<br/>
-
-<img src="https://raw.githubusercontent.com/mehdijebali/mehdijebali/main/metrics.plugin.achievements.svg" width="100%" alt="Achievements"/>
-
 </div>
 
 ---
